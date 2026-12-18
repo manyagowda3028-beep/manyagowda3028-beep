@@ -2,17 +2,17 @@
 
 ### 🎓 Computer Science and Engineering Student
 
-I'm currently pursuing my 5th semester at ATME College of Engineering, Mysuru.
+I'm currently pursuing my 5th semester at **ATME College of Engineering, Mysuru**.
 
-I'm passionate about technology, programming and building solutions to real-world problems.
+I'm passionate about technology, programming, innovation and developing solutions to real-world problems.
 
 ## 👩‍💻 About Me
 
-- 🎓 CSE Student at ATME College of Engineering.
+- 🎓 CSE Student at ATME College of Engineering, Mysuru.
 - 💻 Aspiring Software Developer.
 - 🌱 Continuously learning new technologies.
-- 🏆 HackBites 4.0 National-Level Hackathon Participant.
-- 🚀 Interested in building practical projects.
+- 🏆 Interested in hackathons, technical events and innovation.
+- 🚀 Exploring software development and problem-solving.
 
 ## 💡 Areas of Interest
 
@@ -22,24 +22,6 @@ I'm passionate about technology, programming and building solutions to real-worl
 - Data Structures and Algorithms
 - Problem Solving
 
-## 🛠️ Technologies & Tools
-
-Currently exploring and improving my technical skills.
-
-## 🏆 Achievements
-
-- Participated in HackBites 4.0.
-
-## 📂 My Projects
-
-More projects coming soon!
-
-## 🤝 Connect With Me
-
-- LinkedIn: YOUR-LINKEDIN-URL
-- GitHub: https://github.com/manyagowda3028-beep
-
----
 ## 🛠️ Skills & Technologies
 
 ### Programming Languages
@@ -56,4 +38,35 @@ More projects coming soon!
 - Git
 - GitHub
 - VS Code
+
+## 🏆 Hackathons & Technical Events
+
+- **HackBites 4.0** – National-Level 24-Hour Hackathon hosted at Global Academy of Technology (GAT), Bengaluru (December 5–6, 2026).
+- **TECH-ಶೋಧ** – National-Level 24-Hour Hackathon hosted at Vidyavardhaka College of Engineering (VVCE), Mysuru.
+- **Smart India Hackathon 2026** – Participated in the Internal Hackathon as a member of Team QUANTA MINDS.
+- **TECH TREK** – Technical Treasure Hunt organized at ATME College of Engineering, Mysuru.
+
+## 📚 Workshops & Learning
+
+- SKULERR CORELATE – Two-Day Package Designing Workshop (April 3–4, 2025).
+
+## 🏢 Industrial Visits
+
+- Infosys Mysuru Development Center – Industrial Visit (June 11, 2026).
+
+## 📂 My Projects
+
+- Academic Mini Projects
+- Hackathon Projects
+- Personal Development Projects
+
+More projects coming soon!
+
+## 🤝 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/manya-m-s-955856338
+- GitHub: https://github.com/manyagowda3028-beep
+
+---
+
 ⭐ Thanks for visiting my profile!
