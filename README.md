@@ -40,5 +40,20 @@ More projects coming soon!
 - GitHub: https://github.com/manyagowda3028-beep
 
 ---
+## 🛠️ Skills & Technologies
 
+### Programming Languages
+- C
+- Python
+- Java
+
+### Web Technologies
+- HTML
+- CSS
+- JavaScript
+
+### Tools
+- Git
+- GitHub
+- VS Code
 ⭐ Thanks for visiting my profile!
